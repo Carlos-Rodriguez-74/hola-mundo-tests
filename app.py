@@ -7,7 +7,7 @@ def create_app():
 
     @app.route("/")
     def hola_mundo():
-        return "<h1>Hola Mundo Practica Final de DevOps</h1>", 200
+        return "<h1>Hola Mundo | Practica Final de DevOps</h1>", 200
 
     return app
 

@@ -22,7 +22,7 @@ jobs:
         run: pip install --no-cache-dir -r requirements.txt
 
       - name: Ejecutar pruebas unitarias
-        run: pytest
+        run: python -m pytest
 
       - name: Iniciar sesion en Docker Hub
         uses: docker/login-action@v3
